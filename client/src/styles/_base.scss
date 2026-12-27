@@ -1,0 +1,26 @@
+@use 'variables' as *;
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: $bg;
+  color: $text;
+  font: 16px/1.6 system-ui, sans-serif;
+}
+
+a { color: $accent; }
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: $space * 2 $space;
+
+  &__title { margin: 0 0 $space; }
+}
+
+.status {
+  color: $muted;
+
+  &--error { color: $danger; }
+}

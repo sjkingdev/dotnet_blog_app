@@ -1,0 +1,35 @@
+@use '../variables' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $space;
+  max-width: 380px;
+  margin: 0 auto;
+
+  &--wide { max-width: none; }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  &__label { font-weight: 600; }
+
+  &__input {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid $border;
+    border-radius: $radius;
+    background: $surface;
+    font: inherit;
+
+    &--textarea { min-height: 280px; resize: vertical; }
+  }
+
+  &__preview { max-width: 100%; max-height: 240px; align-self: flex-start; border-radius: $radius; }
+
+  &__check { display: flex; align-items: center; gap: 0.5rem; }
+
+  &__error { margin: 0; color: $danger; }
+}

@@ -1,0 +1,31 @@
+@use '../variables' as *;
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: $space;
+  padding: $space;
+  background: $surface;
+  border-bottom: 1px solid $border;
+
+  &__brand {
+    font-weight: 700;
+    font-size: 1.25rem;
+    text-decoration: none;
+    color: $text;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: $space;
+  }
+
+  &__link {
+    text-decoration: none;
+
+    &--active { text-decoration: underline; }
+  }
+}

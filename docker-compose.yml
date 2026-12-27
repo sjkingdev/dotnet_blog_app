@@ -1,0 +1,13 @@
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: dotnet_dec26_blog
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes" # local development only
+    ports:
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - db-data:/var/lib/mysql
+      - ./server/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+volumes:
+  db-data:

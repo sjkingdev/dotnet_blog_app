@@ -1,0 +1,39 @@
+@use '../variables' as *;
+
+.button {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid $accent;
+  border-radius: $radius;
+  background: $accent;
+  color: #fff;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:disabled { opacity: 0.6; cursor: wait; }
+
+  &--ghost {
+    background: transparent;
+    color: $accent;
+  }
+
+  &--danger {
+    background: transparent;
+    border-color: $danger;
+    color: $danger;
+  }
+}
+
+.badge {
+  display: inline-block;
+  padding: 0 0.5rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-size: 0.75rem;
+
+  &--live { color: $success; }
+  &--hidden { color: $muted; }
+
+  .post__meta & { margin-left: 0.5rem; }
+}
